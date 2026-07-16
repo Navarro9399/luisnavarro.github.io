@@ -1,0 +1,108 @@
+Proyectos
+Data Analyst 
+ - 1 Data Migration (Exception Report UPBO)
+   - Role: Data Analyst
+   - Tools: SQL, Power Bi, Power Automate, Databricks. 
+   - Business Problem: The company was builindg its own 
+   underwritting pllatform in order to have an unified 
+   system across al regions and line of business. At that 
+   moment, all the uw data from one application was being 
+   migrated to another platform, how ever, we needed a 
+   system that could detect data acurracy or misleading 
+   data problems that where frequently occurring.
+   - Data Used: We used the Underwritting data available
+   in both applications. 
+   - Process: At first glqnce, we talked to the uw to understand
+   where they where encountering the most issues related to data acurracy, 
+   after understanding the principal issues, we dessigned SQL queries that 
+   extracted the information we needed and applied the necessary logic to 
+   garantee the data acurracy. 
+   With all this information, we came up with a Power Bi Dashboard that
+   will show to the sqkeholders how well the data migration was going on. 
+   This Dashboar basically tells the user the percentqge of Data acurracy 
+   for each line of business and related to any common mistake, so for example, 
+   an uw could take a look how are they contracts migrating in terms of "pricing".
+   This solution also ofered a practical ICS, from this dashboard, the user can 
+   easily click on the contract number, and it will take him directly to the 
+   contract so he could modify or correct the contract in case it was there because
+   of a manual imput problem.
+   - Key Insights: Developing this soution required high understanding of the applications
+   and of the insurance sector. This solution reduced drasticaly the time it takes to 
+   identify errors and generated an easy and intuitive way of correcting them. 
+   - Link to dashboard: The idea is to show screenshots of the dashboards while explaing it.
+
+ - 2 KPI Maintenance Dashboar (Clement)
+    - Role: Data Analyst. 
+    - Tools: Power BI, Servicenow, Azure DevOps. 
+    - Business Problem: While working on various different app at the same time, we needed
+    an effective sistem to measure the performance of each application, this was more user 
+    oriented, meaning that we wanted to measure our SLA (Service Level Agreements) to our 
+    users, we also wanted to measure the number of tcckets raised by the users regarding 
+    the issue, that could be something simple from information request up to critical bugs
+    inside the applications, We also needed to measure the time it was taking to the team
+    repond to this tickets and how well we were managing.
+    - Data Used: For this reports we used only the data comming from ServiceNow and Azure 
+    DevOps for each application.
+    - Process: We began by identifying our KPIS, what we wanted to measure and how we could 
+    measure the SLA with the data available, form here, we selected the data needed for the
+    KPIS and created the visuals and the dashboards. 
+    - Key Insights: Having this type of dashboards where very helpfull to the team in 
+    different ways, at first, it was more intuitive and easy to follow up on each application,
+    Secondly, it has very helpfull to breifly explain to the managing part of the company how
+    we were managing each application and how we were doing well. 
+    - Final Output: We end up with an intuitive, dinamic dashboard that displayed all the 
+    important information to the user and made it easier to follow up on each application.
+    - Link to dashboard: The idea is to show screenshots of the dashboards while explaing it. 
+
+ - 3 Application Follow (E-Processing Performance)
+    - Role: Data Analyst.
+    - tools: Power BI, SQL, Databricks.
+    - Business Problem: We needed to measure the performance on une of our applications, 
+    the main problem was its complexity, trying to translate a very complex application into
+    easily readable kpi was a very complex task. 
+    - Data Used: Given the complexity of the application and its usage across different 
+    parts of the, we developed an SQL query that provide us all the data needed to generate 
+    all the kpis (screenshots of the SQL query)
+    - Process: We started by defining the KPI with the head of application, we then looked 
+    at our data available in databricks and made the respective request for the data missing.
+    From there we started developing the measures inside Power BI and we found a proper
+    way of displaying all the kpis
+    - Key Insights: colaboration between the Data Analyst and the Head of Product is key,
+    propossing ideas and getting to an agreement on how to display the kpi is valuable to 
+    the final product.
+    Final Output: We translate complexity into a very intuitive dasahboard, that 
+    helps to monitor the performance of the application, and easily explainable to the 
+    managing part of the company. 
+    - Dashboard: screenshots of the Dashboard. 
+
+Data Engenieer. 
+
+ - 1 Power Automate Flows. 
+ - 2 Python (Ask Parita)
+
+ Data Science
+
+ - 1 Look at the proyects made during School.
+
+ Financial Lab 
+
+ - 1 develop new proyects. 
+
+
+ Project Title
+Role: Data Analyst / Data Engineer / Data Scientist
+Tools: Power BI, SQL, Python, etc.
+Business Problem
+Data Used
+Process
+Key Insights
+Final Output
+Link to GitHub / Dashboard / PDF
+
+Delivering BI Solutions to all customers through accurate data, actionable insights and 
+measurable solutions
+
+        Business Intelligence & Data Analyst with experience delivering analytics solutions for product, operations and
+        technology teams. Skilled in Power BI, SQL, Python and automation, with hands-on work in data validation, KPI
+        reporting, product performance monitoring and stakeholder management. Strong ability to turn operational data into
+        business insights, support solution delivery and help users make data-driven decisions.
